@@ -1,0 +1,91 @@
+.clientaleSection {
+    padding: 80px 0;
+}
+
+.clientaleContainer {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 72px;
+}
+
+.clientaleIntro {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.clientaleTitle {
+color: #141414;
+
+/* heading 1 */
+font-family: "Roboto Flex";
+font-size: 69px;
+font-style: normal;
+font-weight: 500;
+line-height: 102%; /* 70.38px */
+letter-spacing: -1.725px;
+}
+
+.clientsGrid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.clientCard {
+    background: #D9D9D933;
+    min-height: 219px;
+    padding: 22px;
+    display: flex;
+}
+
+.cardContent {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.cardContent h3 {
+color: #141414;
+margin: 0 0 4px 0;
+/* small content */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+}
+
+.cardContent p {
+color: #A7A7A7;
+margin: 0;
+/* small content */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+}
+
+.divider {
+    width: 100%;
+    height: 1px;
+    background: #a7a7a7;
+    margin: 28px 0;
+}
+
+.logo {
+    flex: 1;
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo svg {
+    max-width: 100%;
+    max-height: 90px;
+    width: auto;
+    height: auto;
+}

@@ -1,0 +1,162 @@
+.successSection {
+    padding: 120px 0;
+    background: #fff;
+}
+
+.successContainer {
+    width: min(1440px, calc(100% - 120px));
+    margin: 0 auto;
+}
+
+.successIntro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 60px;
+    gap: 60px;
+}
+
+.successTitle {
+    max-width: 700px;
+
+color: #141414;
+
+/* heading 2/regular */
+font-family: "Roboto Flex";
+font-size: 40px;
+font-style: normal;
+font-weight: 400;
+line-height: 106.5%; /* 42.6px */
+letter-spacing: -1px;
+}
+
+.successCTA {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    margin-top: 60px;
+
+color: #141414;
+
+/* small content */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+
+    cursor: pointer;
+}
+
+.ctaArrow {
+    width: 36px;
+    height: 36px;
+
+    border-radius: 50%;
+    background: #161616;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-shrink: 0;
+}
+
+.ctaArrow svg {
+    width: 20px;
+    height: 20px;
+}
+
+.successCases {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.successCase {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #F6F6F6;
+}
+
+.imageWrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 400/275;
+}
+
+.caseImage {
+    object-fit: cover;
+}
+
+.caseContent {
+    padding: 30px 24px 42px;
+    
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.caseHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 34px;
+}
+
+.caseTag {
+    background: #141414;
+
+display: inline-flex;
+height: 30px;
+padding: 10px 18px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+
+color: #FFF;
+
+/* small content */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+}
+
+.caseArrow {
+    width: 30px;
+    height: 30px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #161616;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.caseArrow svg {
+    width: 18px;
+    height: 18px;
+}
+
+.caseTitle {
+    margin: 0;
+
+color: #141414;
+
+/* paragraph */
+font-family: "Roboto Flex";
+font-size: 23px;
+font-style: normal;
+font-weight: 400;
+line-height: 120%; /* 27.6px */
+}

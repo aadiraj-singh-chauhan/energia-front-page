@@ -1,0 +1,82 @@
+.offeringsSection {
+    background: #dff5ef;
+    padding: 100px 0;
+}
+
+.offeringsContainer {
+    width: min(1400px, 90%);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 70px;
+    align-items: start;
+    align-content: start;
+}
+
+
+.offeringsTitle {
+margin: 0;
+color: #141414;
+
+/* heading 1 */
+font-family: "Roboto Flex";
+font-size: 69px;
+font-style: normal;
+font-weight: 500;
+line-height: 102%; /* 70.38px */
+letter-spacing: -1.725px;
+}
+
+.offeringsDescription {
+margin-top: 32px;
+margin-bottom: 0;
+color: #4F4F4F;
+
+/* paragraph */
+font-family: "Roboto Flex";
+font-size: 23px;
+font-style: normal;
+font-weight: 400;
+line-height: 120%; /* 27.6px */
+}
+
+.offeringsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 20px;
+}
+
+.offeringCard {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+}
+
+.offeringImage {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    display: block;
+}
+
+.cardBottom {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.offeringTitle{
+  color: #141414;
+
+/* button */
+font-family: "Roboto Flex";
+font-size: 20px;
+font-style: normal;
+font-weight: 600;
+line-height: 100%; /* 20px */
+text-transform: uppercase;
+}

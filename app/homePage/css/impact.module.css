@@ -1,0 +1,93 @@
+.impactSection {
+    padding: 120px 0;
+    background: #fff;
+}
+
+.impactContainer {
+    width: min(1440px, calc(100% - 160px));
+    margin: 0 auto;
+}
+
+.impactIntro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 48px;
+    gap: 80px;
+}
+
+.impactTitle {
+    flex: 1;
+color: #141414;
+
+/* heading 2 */
+font-family: "Roboto Flex";
+font-size: 40px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+text-transform: uppercase;
+}
+
+.impactDescription {
+    flex: 1;
+color: #4F4F4F;
+
+/* paragraph */
+font-family: "Roboto Flex";
+font-size: 23px;
+font-style: normal;
+font-weight: 400;
+line-height: 120%; /* 27.6px */
+}
+
+.impactGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.card {
+    min-height: 380px;
+    padding: 42px 32px;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+}
+
+.iconContainer {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 64px;
+}
+
+.iconContainer svg {
+    width: 46px;
+    height: auto;
+}
+
+.cardTitle {
+    margin: 0 0 18px;
+color: #FFF;
+
+/* paragraph/bold */
+font-family: "Roboto Flex";
+font-size: 23px;
+font-style: normal;
+font-weight: 600;
+line-height: 115%; /* 26.45px */
+}
+
+.cardDescription {
+    margin: 0;
+color: #FFF;
+
+/* body text */
+font-family: "Roboto Flex";
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 21px; /* 131.25% */
+}

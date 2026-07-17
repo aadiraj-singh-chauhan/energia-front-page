@@ -1,0 +1,162 @@
+.footerSection {
+    width: 100%;
+    background: #fff;
+    border-top: 1px solid #DCEFE9;
+    padding: 80px 0 48px;
+}
+
+.container {
+    width: 86%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.logoRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 88px;
+}
+
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navLinks a {
+    color: #141414;
+    text-decoration: none;
+
+/* small content/CAPS */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+letter-spacing: 0.28px;
+text-transform: uppercase;
+}
+
+.language {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.active {
+color: #141414;
+
+/* small content/CAPS */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+letter-spacing: 0.28px;
+text-transform: uppercase;
+    border-bottom: 2px solid #141414;
+    padding-bottom: 4px;
+}
+
+.nonactive {
+color: #141414;
+
+/* small content/CAPS */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+letter-spacing: 0.28px;
+text-transform: uppercase;
+    padding-bottom: 4px;
+}
+
+.middleRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 110px;
+}
+
+.linksSection {
+    display: flex;
+    gap: 47px;
+}
+
+.linkColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.linkColumn a {
+color: #8A8A8A;
+
+/* small content */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+text-decoration: none;
+}
+
+.socialSection {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.socialSection p {
+color: #8A8A8A;
+
+/* small content */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+    margin-bottom: 24px;
+}
+
+.socialIcons {
+    display: flex;
+    align-items: center;
+    gap: 22.2px;
+}
+
+.bottomSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bottomLinks {
+    display: flex;
+    gap: 29px;
+}
+
+.bottomLinks a {
+color: #8A8A8A;
+
+/* small content */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+text-decoration: none;
+}
+
+.copyright {
+color: #8A8A8A;
+
+/* small content */
+font-family: "Roboto Flex";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 115%; /* 16.1px */
+}
